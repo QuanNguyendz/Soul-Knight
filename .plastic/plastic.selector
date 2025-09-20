@@ -1,0 +1,4 @@
+repository "Soul-Knight 2025-09-18_17-16-18/Soul-Knight@18968328057631@cloud"
+  path "/"
+    br "/main"
+    co "/main"

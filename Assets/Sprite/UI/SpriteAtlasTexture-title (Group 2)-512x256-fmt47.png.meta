@@ -1,0 +1,520 @@
+fileFormatVersion: 2
+guid: d298d925f9e4c414da93eb51f905c780
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8303722422735086136
+    second: SpriteAtlasTexture-title (Group 2)-512x256-fmt47_0
+  - first:
+      213: -4227097735267788195
+    second: SpriteAtlasTexture-title (Group 2)-512x256-fmt47_1
+  - first:
+      213: 8414142745611249163
+    second: SpriteAtlasTexture-title (Group 2)-512x256-fmt47_2
+  - first:
+      213: -3038455794039780618
+    second: SpriteAtlasTexture-title (Group 2)-512x256-fmt47_3
+  - first:
+      213: 3364125791224503838
+    second: SpriteAtlasTexture-title (Group 2)-512x256-fmt47_4
+  - first:
+      213: -2291915431384573653
+    second: SpriteAtlasTexture-title (Group 2)-512x256-fmt47_5
+  - first:
+      213: 2615739336844626352
+    second: SpriteAtlasTexture-title (Group 2)-512x256-fmt47_6
+  - first:
+      213: 3338484899231786974
+    second: SpriteAtlasTexture-title (Group 2)-512x256-fmt47_7
+  - first:
+      213: 5065520023779942126
+    second: SpriteAtlasTexture-title (Group 2)-512x256-fmt47_8
+  - first:
+      213: 4163418225557612492
+    second: SpriteAtlasTexture-title (Group 2)-512x256-fmt47_9
+  - first:
+      213: 5437053255994676933
+    second: SpriteAtlasTexture-title (Group 2)-512x256-fmt47_10
+  - first:
+      213: -9024465357499209898
+    second: SpriteAtlasTexture-title (Group 2)-512x256-fmt47_11
+  - first:
+      213: 3502355681760924316
+    second: SpriteAtlasTexture-title (Group 2)-512x256-fmt47_12
+  - first:
+      213: -7842670971557131847
+    second: SpriteAtlasTexture-title (Group 2)-512x256-fmt47_13
+  - first:
+      213: 2130532602189935739
+    second: SpriteAtlasTexture-title (Group 2)-512x256-fmt47_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SpriteAtlasTexture-title (Group 2)-512x256-fmt47_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 147
+        width: 26
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cddd67937043cc80800000000000000
+      internalID: -8303722422735086136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpriteAtlasTexture-title (Group 2)-512x256-fmt47_1
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 147
+        width: 14
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5a518281055655c0800000000000000
+      internalID: -4227097735267788195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpriteAtlasTexture-title (Group 2)-512x256-fmt47_2
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 147
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b06a6914f3a05c470800000000000000
+      internalID: 8414142745611249163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpriteAtlasTexture-title (Group 2)-512x256-fmt47_3
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 168
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fa0882cd8c35d5d0800000000000000
+      internalID: -3038455794039780618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpriteAtlasTexture-title (Group 2)-512x256-fmt47_4
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 147
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1e9aad4596cfae20800000000000000
+      internalID: 3364125791224503838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpriteAtlasTexture-title (Group 2)-512x256-fmt47_5
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 147
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b291619ee0b7130e0800000000000000
+      internalID: -2291915431384573653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpriteAtlasTexture-title (Group 2)-512x256-fmt47_6
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 147
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b9c3ad6119fc4420800000000000000
+      internalID: 2615739336844626352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpriteAtlasTexture-title (Group 2)-512x256-fmt47_7
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 147
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed767bae35ea45e20800000000000000
+      internalID: 3338484899231786974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpriteAtlasTexture-title (Group 2)-512x256-fmt47_8
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 147
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eee18049f975c4640800000000000000
+      internalID: 5065520023779942126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpriteAtlasTexture-title (Group 2)-512x256-fmt47_9
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 147
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc7afb141de67c930800000000000000
+      internalID: 4163418225557612492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpriteAtlasTexture-title (Group 2)-512x256-fmt47_10
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 140
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c6917c212b447b40800000000000000
+      internalID: 5437053255994676933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpriteAtlasTexture-title (Group 2)-512x256-fmt47_11
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 29
+        width: 306
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 657e07e2298a2c280800000000000000
+      internalID: -9024465357499209898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpriteAtlasTexture-title (Group 2)-512x256-fmt47_12
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 119
+        width: 94
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c925e60bfedda9030800000000000000
+      internalID: 3502355681760924316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpriteAtlasTexture-title (Group 2)-512x256-fmt47_13
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 44
+        width: 109
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b9c11abd4c392390800000000000000
+      internalID: -7842670971557131847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpriteAtlasTexture-title (Group 2)-512x256-fmt47_14
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 454
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b747be71d1c219d10800000000000000
+      internalID: 2130532602189935739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SpriteAtlasTexture-title (Group 2)-512x256-fmt47_0: -8303722422735086136
+      SpriteAtlasTexture-title (Group 2)-512x256-fmt47_1: -4227097735267788195
+      SpriteAtlasTexture-title (Group 2)-512x256-fmt47_10: 5437053255994676933
+      SpriteAtlasTexture-title (Group 2)-512x256-fmt47_11: -9024465357499209898
+      SpriteAtlasTexture-title (Group 2)-512x256-fmt47_12: 3502355681760924316
+      SpriteAtlasTexture-title (Group 2)-512x256-fmt47_13: -7842670971557131847
+      SpriteAtlasTexture-title (Group 2)-512x256-fmt47_14: 2130532602189935739
+      SpriteAtlasTexture-title (Group 2)-512x256-fmt47_2: 8414142745611249163
+      SpriteAtlasTexture-title (Group 2)-512x256-fmt47_3: -3038455794039780618
+      SpriteAtlasTexture-title (Group 2)-512x256-fmt47_4: 3364125791224503838
+      SpriteAtlasTexture-title (Group 2)-512x256-fmt47_5: -2291915431384573653
+      SpriteAtlasTexture-title (Group 2)-512x256-fmt47_6: 2615739336844626352
+      SpriteAtlasTexture-title (Group 2)-512x256-fmt47_7: 3338484899231786974
+      SpriteAtlasTexture-title (Group 2)-512x256-fmt47_8: 5065520023779942126
+      SpriteAtlasTexture-title (Group 2)-512x256-fmt47_9: 4163418225557612492
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
